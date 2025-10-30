@@ -1,0 +1,6 @@
+Test Case 1: Verify user can log in with valid credentials
+Steps:
+1. Open login page
+2. Enter valid username and password
+3. Click Login
+Expected Result: User should successfully log in and redirect to dashboard.
