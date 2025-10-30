@@ -4,3 +4,7 @@ Steps:
 2. Enter valid username and password
 3. Click Login
 Expected Result: User should successfully log in and redirect to dashboard.
+
+
+2. Verify that the UI elements (buttons, labels) are properly aligned
+
